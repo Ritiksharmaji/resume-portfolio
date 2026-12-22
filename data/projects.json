@@ -155,7 +155,6 @@
     "platforms": "Web",
     "live": "https://sites.onekampus.com",
     "liveLabel": "sites.onekampus.com",
-    "source": "https://github.com/Ritiksharmaji/site-auto-matrix",
     "visual": "tenants",
     "shots": {
       "cover": "/projects/site-auto-matrix/cover.jpg",
